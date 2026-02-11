@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Debug files
+debug.html
+debug_text.txt
+debug_screenshot.png
+error_debug.html
+error_screenshot.png
+
+# Environment variables
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Playwright
+.playwright/

@@ -1,0 +1,26 @@
+{
+  "name": "back-meta",
+  "version": "1.0.0",
+  "description": "API REST no oficial para obtener datos de videojuegos desde Metacritic",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+    "keywords": [
+    "metacritic",
+    "api",
+    "games",
+    "scraping",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.13.4",
+    "cheerio": "^1.2.0",
+    "express": "^5.2.1",
+    "playwright": "^1.58.0"
+  }
+}
